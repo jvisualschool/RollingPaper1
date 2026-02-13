@@ -1,0 +1,18 @@
+# Rolling Paper 2026 - RPAPER1
+
+# 🔴 민감 정보 (절대 커밋 금지)
+db.config.php
+AWS.txt
+
+# SSH 키
+*.pem
+
+# 시드 파일 (서버 전용)
+seed.php
+seed2.php
+
+# 시스템/캐시
+*.log
+.DS_Store
+.cache_ggshield
+node_modules/
